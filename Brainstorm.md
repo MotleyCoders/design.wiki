@@ -8,3 +8,7 @@
   * Sandboxing - We *can* sandbox tightly what plugins can do, but should we?  
     * We could also offer a few 'permissions' that the user could grant that would allow plugins to do specific security related things (such as local file access, global hotkeys or some other such thing) - This just goes hand in hand with protecting users from aberrant plugins with too much power.  (Maybe we shouldn't try to be the police, dunno)
   * Cross Plugin Communication / API - I think there are some great possibilities for plugin authors to expand on 'services' for plugins.  Think of it as an npm module for hain plugins.  An example might be a plugin that just provides website favicon services to other plugins.
+
+
+## Brayden
+* Resources and dependencies should be decentralized or built on solid frameworks, repos, etc. I am mainly looking at Hain's need to go through http://npmsearch.com (which is itself a dead product too). It really is a weak point for plugin distribution. It would make far more sense to have a more standardized method for package/plugin management rather than trying to roll our own. More to the point if we need to query npm find a more direct way to query than a proxy site.
