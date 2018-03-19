@@ -11,7 +11,7 @@
 
 
 ## Brayden
-* Resources and dependencies should be decentralized or built on solid frameworks, repos, etc. I am mainly looking at Hain's need to go through http://npmsearch.com (which is itself a dead product too). It really is a weak point for plugin distribution. It would make far more sense to have a more standardized method for package/plugin management rather than trying to roll our own. More to the point if we need to query npm find a more direct way to query than a proxy site.
+* Resources and dependencies should be decentralized or built on solid frameworks, repos, etc. I am mainly looking at Hain's need to go through http://npmsearch.com (which is itself a dead project too). It really is a weak point for plugin distribution. It would make far more sense to have a more standardized method for package/plugin management rather than trying to roll our own. More to the point if we need to query npm find a more direct way to query than a proxy site.
 
 * I do agree with the tight API scope. 'Eating our own API' might not be a bad idea. It will give us a good perspective on what plugin devs would have to sift through to get something running. It would also open up the possibility of a very modular launcher. Options are always nice :)
 
