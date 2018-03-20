@@ -2,8 +2,12 @@
 We can use this page to document what other launchers do / can do / how they do it to inform our design.
 
 # Clint
-* Other projects of interest: [fzf]
-* Windows: [executor], [Listary5]
+### Other projects of interest
+* [fzf]
+
+### Windows
+* [executor]
+* [Listary5]
 
 # Brayden
 
