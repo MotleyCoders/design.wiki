@@ -7,3 +7,6 @@ We can use this page to document what other launchers do / can do / how they do 
 Tab separation of arguments (ex Launchy). This would allow for easier processing of command arguments without the need for parsing a full command in one.
 
 [Launchy Example](https://i.imgur.com/TkYRIOs.png)
+
+# Posts from Others
+@notatestuser: [Finda](https://keminglabs.com/blog/building-a-fast-electron-app-with-rust/)
