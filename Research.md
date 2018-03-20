@@ -9,4 +9,4 @@ Tab separation of arguments (ex Launchy). This would allow for easier processing
 [Launchy Example](https://i.imgur.com/TkYRIOs.png)
 
 # Posts from Others
-@notatestuser: [Finda](https://keminglabs.com/blog/building-a-fast-electron-app-with-rust/)
+@notatestuser: [Finda](https://keminglabs.com/blog/building-a-fast-electron-app-with-rust/) - Building a fast Electron app with Rust
