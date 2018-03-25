@@ -16,3 +16,8 @@
 * I do agree with the tight API scope. 'Eating our own API' might not be a bad idea. It will give us a good perspective on what plugin devs would have to sift through to get something running. It would also open up the possibility of a very modular launcher. Options are always nice :)
 
 * I mentioned this in 'Research' but a more dynamic approach to command arguments/parameters would make user and developer experience much more flexible. Specifically, I am looking 'tab separated' commands found in launchers I have loved in the past (ie Launchy). Parsing Hain's arguments in one giant string was not fun.
+
+## Heejin
+* Electron Applications needs too much memory footprints, so we need to carefully design every component to reduce memory footprints as much as possible
+
+* We might need to make several layers for plugins (1st party: no sandbox, 3rd party: sandboxed), then we can reduce memory footprints as much as possible
