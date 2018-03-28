@@ -17,6 +17,8 @@
 
 * I mentioned this in 'Research' but a more dynamic approach to command arguments/parameters would make user and developer experience much more flexible. Specifically, I am looking 'tab separated' commands found in launchers I have loved in the past (ie Launchy). Parsing Hain's arguments in one giant string was not fun.
 
+* Might go without saying but a light minimal design would be awesome. This was a great aspect of Hain. Definitely, something we should emulate with this project.
+
 ## Heejin
 * Electron Applications needs too much memory footprints, so we need to carefully design every component to reduce memory footprints as much as possible
 
